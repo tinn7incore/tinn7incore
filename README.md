@@ -1,6 +1,6 @@
 
 
-![Screnshot](https://github.com/tinn7incore/tinn7incore/blob/main/IMG_0181.jpeg)
+![Screnshot](https://github.com/tinn7incore/tinn7incore/blob/main/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F24_20261209222640.png)
 
 my favourite kitten is Lowe;33
   16 . c + h, afk
